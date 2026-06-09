@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name = "tujuan_pinjaman">
+        <item>Modal Usaha</item>
+        <item>Biaya Pendidikan</item>
+        <item>Biaya Medis</item>
+        <item>Renovasi Rumah</item>
+        <item>Dana Pernikahan atau Multiguna</item>
+        <item>Lain-lain</item>
+    </string-array>
+
+    <string-array name="riwayat_pembayaran">
+        <item>Baik – tidak pernah telat</item>
+        <item>Pernah telat 1-30 hari</item>
+        <item>Pernah telat 31-60 hari</item>
+        <item>Pernah telat lebih dari 60 hari</item>
+    </string-array>
+</resources>
